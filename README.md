@@ -1,3 +1,5 @@
+# AI-Assisted Hardware Design
+
 This hardware design features an **STM32G4** MCU with **CAN-FD** interface, a **4–20mA** current-loop input stage conditioned for **ADC** measurement, an on-board **accelerometer**, a **temperature sensor** (`TMP101`), and a **switching power supply** stage (`24V` input) with dedicated analog decoupling and ESD/surge protection.
 
 ![STM32G4 CAN-FD Sensor Node 3D View](images/3D.png)
