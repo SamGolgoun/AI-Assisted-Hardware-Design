@@ -1,4 +1,4 @@
-# Industrial DAQ Sensor Node (24V) — STM32G4 CAN-FD PCB Design
+# AI-Assisted Industrial DAQ Sensor Node (24V) — STM32G4 CAN-FD PCB Design
 
 ## Overview & Purpose
 This project designs a **24V industrial sensor and data acquisition (DAQ) node** in **KiCad** built around the **STM32G431CBUx (UFQFPN48)** microcontroller and a **TCAN332 CAN-FD transceiver** for industrial sensing and CAN-FD communication.
