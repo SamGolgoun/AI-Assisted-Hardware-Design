@@ -15478,7 +15478,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x02"
+		(property "Value" "Termination Resistor"
 			(at 29.21 90.1699 90)
 			(show_name no)
 			(do_not_autoplace no)

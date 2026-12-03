@@ -2020,7 +2020,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C11"
-			(at -2.66 0.13 90)
+			(at -2.95 0 90)
 			(layer "F.SilkS")
 			(uuid "36e731f4-b100-4519-9374-d1547bba2710")
 			(effects
@@ -7903,7 +7903,7 @@
 		(descr "Through hole straight pin header, 1x02, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x02 2.54mm single row")
 		(property "Reference" "J3"
-			(at -2.4 1.24 90)
+			(at -0.1 -2.675 180)
 			(layer "F.SilkS")
 			(uuid "f079abc8-edaf-4326-8cc7-ae1695bff62b")
 			(effects
@@ -7913,7 +7913,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x02"
+		(property "Value" "Termination Resistor"
 			(at 0 4.92 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -8145,7 +8145,7 @@
 		(descr "Through hole straight pin header, 1x04, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x04 2.54mm single row")
 		(property "Reference" "J1"
-			(at -1.11 -2.42 0)
+			(at 0 10.28 0)
 			(layer "F.SilkS")
 			(uuid "58ebe366-d766-4150-bb54-027c42f7d3e4")
 			(effects
@@ -11885,7 +11885,7 @@
 		(descr "SOD-123")
 		(tags "SOD-123")
 		(property "Reference" "D1"
-			(at 0 2.45 90)
+			(at -2.55 2.15 90)
 			(layer "F.SilkS")
 			(uuid "4f6ef0b4-820e-4343-b8ee-0f55cc05832c")
 			(effects
@@ -12635,6 +12635,79 @@
 		)
 		(layer "Edge.Cuts")
 		(uuid "ef8bbd3f-8913-4737-97cd-78ebfb7dd919")
+	)
+	(gr_text "CAN_L\n\n\n\n\n\nCAN_H"
+		(at 168.2 101.2 0)
+		(layer "F.SilkS")
+		(uuid "869e725a-a753-4f01-a3b1-d3f85c699fdc")
+		(effects
+			(font
+				(size 0.3 0.3)
+				(thickness 0.0625)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "24V\n\n\n\n\n\nGND\n\n\n\n\nCAN_H\n\n\n\n\n\nCAN_L"
+		(at 173.45 97.95 0)
+		(layer "F.SilkS")
+		(uuid "226810c4-4a10-42d6-9d05-b85c1de6d2b1")
+		(effects
+			(font
+				(size 0.3 0.3)
+				(thickness 0.0625)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text " 3V3\n\n\n SWDIO"
+		(at 106 81.15 0)
+		(layer "F.SilkS")
+		(uuid "7291eb2f-aa86-4bf2-ac9c-800fd77d9466")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text " SWCLK\n\n\n GND\n\n\n NRST"
+		(at 106 88.85 0)
+		(layer "F.SilkS")
+		(uuid "f0fa1dc1-f055-42db-93b5-12a206bed39f")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "GND\n\nI_IN\n\n24V"
+		(at 106.95 107.6 0)
+		(layer "F.SilkS")
+		(uuid "c78485c9-2ef7-4a33-bdc2-6af351a6d50b")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "AI Assisted DAQ design\nV.1\nSamGol"
+		(at 114.65 114.4 0)
+		(layer "F.SilkS")
+		(uuid "7bd31a7b-4501-4173-84a8-855f6dcffd91")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
 	)
 	(segment
 		(start 149.125 90.125)
@@ -13456,7 +13529,7 @@
 		(uuid "0d6b8ee2-4b85-4b40-adf3-0adad9dd71bc")
 	)
 	(via
-		(at 173.49 94.72)
+		(at 173.15 95)
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
@@ -17808,14 +17881,6 @@
 		(layer "F.Cu")
 		(net "Net-(J3-Pin_1)")
 		(uuid "e4851d04-df30-481d-bf6e-9d920e61a34f")
-	)
-	(segment
-		(start 169.5 94.4)
-		(end 169.3 94.4)
-		(width 0.3)
-		(layer "F.Cu")
-		(net "Net-(J3-Pin_1)")
-		(uuid "e84f6052-a620-4bdb-9ba2-165c6f92542c")
 	)
 	(via
 		(at 169.3 94.4)
