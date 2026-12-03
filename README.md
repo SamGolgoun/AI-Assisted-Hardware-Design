@@ -11,7 +11,7 @@ This project designs a **24V industrial sensor and data acquisition (DAQ) node**
 
 ## Current Status
 - **Schematic:** Finalized and included in the repository.
-- **PCB Layout (In Progress):** The `.kicad_pcb` layout is being routed and validated using an **AI-assisted, code-driven workflow** in **VS Code** with **Python** scripts rather than manual GUI-only edits.
+- **PCB Layout:** The `.kicad_pcb` layout is being routed and validated using an **AI-assisted, code-driven workflow** in **VS Code** with **Python** scripts rather than manual GUI-only edits.
 
 ## Key Engineering Features
 - **Code-Driven & AI-Assisted Workflow:** Routing steps, geometry checks, and rule gates are scripted in Python inside VS Code with AI assistant tools.
